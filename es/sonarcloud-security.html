@@ -254,7 +254,7 @@ trial: https://marketplace.bitegarden.com/download/download-form/62
           <p>
           <pre>...
 Mandatory properties:
-
+                     sonar.region = SonarQube Cloud region. Options are eu (default), us, or au.
                       sonar.token = your user security token to authenticate against SonarCloud.
                                     It is recommended to generate a new token for this app.
                  sonar.projectKey = the project key from SonarCloud. You can find it in SonarCloud project information
@@ -292,7 +292,12 @@ Mandatory properties:
                 sonar.pullRequest = the pull request key to analyze instead of a branch (mutually exclusive with sonar.branch)
                        footer.url = URL of the image to display centered in footer (PNG or JPG format are supported)
                       user.locale = Locale to use for generated PDF file. Options are English (user.locale=en) or Spanish (user.locale=es)
-                           output = File name for the generated report
+                           output = File name or legacy path; &lt;report.type&gt;- is prefixed only to the file name
+                                    Empty or omitted: &lt;report.type&gt;-&lt;projectKey&gt;.pdf
+                                    Relative paths are resolved inside outputPath; absolute paths take precedence
+                       outputPath = Absolute or relative destination directory (must already exist)
+                                    Default: current working directory. Use output to specify the file name
+
             report.optional.label = Extra optional label (To display optional label, its required optional value too, else, it won't be rendered)
             report.optional.value = Description for the optional value
 disable.iso5055.not.supported.cwe = If you want to show Not Supported CWE, change that option to false (default is true)
