@@ -33,6 +33,12 @@
   background-color: #F5F5F5;
 }
 
+iframe[src*="youtube.com/embed/"] {
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
 .modPriceBox {
   border: 1px solid #e0e0e0;
   padding: 0 15px 15px;
@@ -116,6 +122,12 @@
 
 #clients-logo {
   padding-top: 50px;
+}
+
+@media (min-width: 992px) {
+  #customers .customer-logos {
+    margin-inline: -40px;
+  }
 }
 
 .center-image {
