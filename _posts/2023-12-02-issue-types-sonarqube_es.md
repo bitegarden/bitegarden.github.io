@@ -35,6 +35,8 @@ Un code smell es un problema que hace que el **código sea dificil de entender**
 
 Hay que recordar en la **última release de SonarQube 10.3**, Sonar anunció que estos tipos de issues quedarán **obsoletos**. Por lo que en nuevas actualizaciones las issues ahora estarán realacionadas con los atributos de Clean Code y las cualidades de software afectadas. 
 
+Si necesitas compartir los resultados de un análisis de SonarQube Server, puedes exportar un informe detallado que agrupe los bugs, las vulnerabilidades y los code smells por tipo. Consulta los formatos disponibles y las versiones compatibles en la [ficha de Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport).
+
 Si necesitas más información sobre SonarQube, puedes contactar con nosotros a través de este [formulario](https://www.bitegarden.com/es/contact/).
 
 

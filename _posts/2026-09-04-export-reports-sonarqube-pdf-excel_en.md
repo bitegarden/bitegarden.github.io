@@ -83,6 +83,8 @@ The choice depends on what you want to do with the results:
 
 - **ODT**: a good option when you want to use a template and adapt the document to your organization's needs.
 
+Check the available formats and compatibility on the Marketplace listing for your platform: [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) or [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport).
+
 <h2>Why use a plugin to generate SonarQube reports?</h2>
 
 SonarQube is primarily designed to **analyze and visualize code quality**. When you need to turn all that information into documentation, doing it manually can involve reviewing different screens and transferring the data to another document.
@@ -91,5 +93,5 @@ bitegarden's Report Plugins automate this process. In just a few clicks, you can
 
 If you need to export **SonarQube to PDF, generate an Excel** file with your project metrics, or create a detailed report with bugs, code smells, coverage, duplication, and security, bitegarden's Report Plugins can considerably simplify the process.
 
-[You can download](https://marketplace.bitegarden.com/product/bitegardenReport) the Report Plugin for SonarQube&trade; Server here, and if you work with SonarQube Cloud, you can [download here](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport) the Report for SonarQube&trade; Cloud.
+[Download the free 14-day Server trial](https://marketplace.bitegarden.com/download/download-form/55) or [download the free 14-day Cloud trial](https://marketplace.bitegarden.com/download/download-form/64).
 

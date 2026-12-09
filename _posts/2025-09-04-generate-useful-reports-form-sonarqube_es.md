@@ -12,7 +12,7 @@ SonarQube es una herramienta fundamental para equipos de desarrollo que buscan *
 
 ¿Te ha pasado que necesitas preparar un reporte detallado y terminas exportando datos manualmente, copiando pantallas o creando documentos desde cero? Esta tarea puede resultar lenta, repetitiva y propensa a errores.
 
-En este artículo, veremos **cómo generar reportes más completos y útiles** directamente desde SonarQube, gracias a dos plugins de bitegarden que te permiten simplificar este proceso: [Report Plugin for SonarQube&trade; Server](https://marketplace.bitegarden.com/product/bitegardenReport) y [Report for SonarQube&trade; Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport).
+En este artículo, veremos **cómo generar reportes más completos y útiles** directamente desde SonarQube con los plugins de informes de bitegarden para Server y Cloud.
 
 <h2>Report Plugin for SonarQube&trade; Server</h2>
 
@@ -34,11 +34,10 @@ Aquí tienes un ejemplo del informe que puedes obtener con el Report Plugin for 
 
 Tanto si tu instancia de **SonarQube es Server o Cloud**, dar el salto a reportes más completos es muy sencillo:
 
-1 - Descarga el plugin adecuado:
+1 - Elige el plugin de informes para tu plataforma:
 
-[Descarga la versión de prueba gratuita de 14 días para Server](https://marketplace.bitegarden.com/download/download-form/55).
-
-[Descarga la versión de prueba gratuita de 14 días para Cloud](https://marketplace.bitegarden.com/download/download-form/64).
+- **SonarQube Server** — [Ver Report Plugin for SonarQube Server en bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenReport) · [Descargar la prueba gratuita de 14 días para Server](https://marketplace.bitegarden.com/download/download-form/55)
+- **SonarQube Cloud** — [Ver Report for SonarQube Cloud en bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport) · [Descargar la prueba gratuita de 14 días para Cloud](https://marketplace.bitegarden.com/download/download-form/64)
 
 2 - Instálalo en tu instancia (solo en Server) en pocos minutos, sin configuraciones complicadas. A continuación, te dejamos las instrucciones: 
 
