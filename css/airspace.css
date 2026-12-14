@@ -6,8 +6,8 @@
  * 
  */
 
-@import url(//fonts.googleapis.com/css?family=Open+Sans:400,300,600);
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f%5B%5D=sentient%401%2C2&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 /* var text-decoration */
 /*--
@@ -22,8 +22,17 @@ h2,
 h3,
 h4,
 h5,
+h6,
+.post-area a strong,
+.modPriceBox p.level {
+  font-family: 'Sentient', Georgia, serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
 h6 {
-  font-family: 'Poppins', sans-serif;
   font-weight: 600;
 }
 /**
@@ -73,8 +82,21 @@ header .navbar {
   margin-bottom: 0px;
   border: 0px;
 }
+.site-header > .row {
+  margin-inline: 0;
+}
 header .navbar-brand {
   padding-top: 5px;
+}
+.site-header .navbar-brand {
+  display: flex;
+  align-items: center;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-header .navbar-brand img {
+  height: 42px;
+  width: auto;
 }
 header .navbar-default {
   background: none;
@@ -97,27 +119,46 @@ font header .navbar-default .navbar-nav li a:hover {
 	Slider Start
 --*/
 #slider {
-  background: url("../img/background.png") no-repeat;
-  background-size: cover;
-  background-attachment: fixed;
-  background-position: 10% 0%;
-  padding: 200px 0 280px 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  padding: 48px 0;
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+#slider .hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  visibility: hidden;
+}
+#slider .hero-video.is-visible {
+  visibility: visible;
 }
 #slider:before {
   content: "";
   position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(to left, #928dab, #1f1c2c 70%);
-  opacity: 0.9;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to right, rgba(14, 12, 24, 0.82), rgba(14, 12, 24, 0.62));
+}
+#slider > .container {
+  position: relative;
+  z-index: 2;
+  max-width: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  #slider .hero-video {
+    display: none;
+  }
 }
 #slider .block {
-  color: #E3E3E4;
+  color: #fff;
 }
 #slider .block h1 {
   font-weight: 500;
@@ -127,7 +168,6 @@ font header .navbar-default .navbar-nav li a:hover {
 #slider .block p {
   font-size: 24px;
   line-height: 40px;
-  font-family: 'Maven Pro', sans-serif;
   font-weight: 300;
 }
 /*--
@@ -277,7 +317,6 @@ font header .navbar-default .navbar-nav li a:hover {
   background-attachment: fixed;
   padding: 70px 0px;
   position: relative;
-  text-align: center;
   color: #fff;
 }
 #call-to-action:before {
@@ -292,6 +331,12 @@ font header .navbar-default .navbar-nav li a:hover {
   background: #1d192c;
   opacity: 0.8;
 }
+#call-to-action h1 {
+  font-weight: 500;
+  font-size: 52px;
+  padding-bottom: 45px;
+}
+
 #call-to-action h2 {
   padding-bottom: 20px;
   line-height: 33px;
@@ -299,7 +344,7 @@ font header .navbar-default .navbar-nav li a:hover {
   font-size: 30px;
 }
 #call-to-action p {
-  font-size: 18px;
+  font-size: 24px;
   line-height: 1.6;
 }
 #call-to-action .btn-call-to-action {
@@ -314,7 +359,7 @@ font header .navbar-default .navbar-nav li a:hover {
 	Feature Start
 --*/
 #feature {
-  background: url("../img/featue-bg.jpg");
+  background: url("../img/fondo-productos.jpg");
   background-position: 50% 94px;
   width: 100%;
   display: block;
@@ -803,8 +848,7 @@ font header .navbar-default .navbar-nav li a:hover {
   padding-left: 90px;
 }
 #slider-contact .block h1 {
-  font-family: 'Inter', sans-serif;
-  font-weight: 100;
+  font-weight: 300;
   font-size: 45px;
   line-height: 60px;
   letter-spacing: 6px;
@@ -813,7 +857,6 @@ font header .navbar-default .navbar-nav li a:hover {
 #slider-contact .block p {
   font-size: 23px;
   line-height: 40px;
-  font-family: 'Inter', sans-serif;
   font-weight: 300;
   letter-spacing: 1px;
   word-spacing: 3px;
@@ -853,7 +896,6 @@ font header .navbar-default .navbar-nav li a:hover {
   background: #47424C;
   border: none;
   color: #fff;
-  font-family: 'Open Sans', sans-serif;
   font-size: 18px;
 }
 /*--
@@ -891,7 +933,6 @@ font header .navbar-default .navbar-nav li a:hover {
   background: #47424C;
   border: none;
   color: #fff;
-  font-family: 'Open Sans', sans-serif;
   font-size: 18px;
 }
 
@@ -943,7 +984,6 @@ font header .navbar-default .navbar-nav li a:hover {
   width: 100%;
 }
 #contact-box .block h2 {
-  font-family: 'Open Sans', sans-serif;
   font-weight: 300;
   color: #000;
   font-size: 28px;

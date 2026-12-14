@@ -5,6 +5,19 @@
 -------------------------------------------------------------------------------
 cols    1     2      3      4      5      6      7      8      9      10
 px      68    160    252    344    436    528    620    712    804    896    */
+@media only screen and (min-width: 768px) {
+  .site-header .navbar-nav > li {
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 1199px) {
+  header.site-header .navbar-default .navbar-nav li a {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
 /*		Tablet Layout: 768px.
 		Gutters: 24px.
 		Outer margins: 28px.
@@ -68,15 +81,6 @@ px      68    160    252    344    436    528    620    712    */
   /*---------------------------------------------
 					Work Start 
 -----------------------------------------------*/
-  /*--
-	slider-work Start 
---*/
-  #slider-work .block h1 {
-    font-size: 28px;
-  }
-  #slider-work .block p {
-    font-size: 15px;
-  }
   /*--
 	portfolio Start 
 --*/
@@ -151,6 +155,47 @@ px      68    160    252    344    436    528    620    712    */
 -----------------------------------------------*/
   /*------------------*/
 }
+@media only screen and (max-width: 991px) {
+  :is(#slider, #global-header, #global-header-product, #global-header-downloads,
+      #global-header-blog, #plugins-header, #slider-contact) .block h1 {
+    font-size: clamp(32px, 6vw, 52px);
+    overflow-wrap: anywhere;
+  }
+  :is(#slider, #global-header, #global-header-product, #global-header-downloads,
+      #global-header-blog, #plugins-header, #slider-contact) .block p {
+    font-size: clamp(17px, 2.5vw, 20px);
+    line-height: 1.55;
+    letter-spacing: normal;
+    word-spacing: normal;
+  }
+  #slider .block h1 {
+    padding-bottom: 12px;
+  }
+  #feature {
+    background: none;
+  }
+  #feature .row > a,
+  #portfolio-work .row > .col-md-6 > a {
+    display: grid;
+    gap: 12px;
+    align-items: start;
+  }
+  #feature .row > a {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  #portfolio-work .row > .col-md-6 > a {
+    grid-template-columns: 60px minmax(0, 1fr);
+    margin-bottom: 20px;
+  }
+  #feature .row > a > div,
+  #portfolio-work .row > .col-md-6 > a > div {
+    width: auto;
+    padding-inline: 0;
+  }
+  #portfolio-work .portfolio-product-title {
+    margin-top: 0;
+  }
+}
 /*		Mobile Layout: 320px.
 		Gutters: 24px.
 		Outer margins: 34px.
@@ -159,6 +204,12 @@ px      68    160    252    344    436    528    620    712    */
 cols    1     2      3
 px      68    160    252    */
 @media only screen and (max-width: 767px) {
+  body > .container,
+  section > .container,
+  footer > .container,
+  .post-area {
+    padding-inline: 22px;
+  }
   /*---------------------------------------------
 					Index Start 
 -----------------------------------------------*/
@@ -166,27 +217,48 @@ px      68    160    252    */
     padding-left: 0px;
   }
   h2 {
-    font-size: 18px;
-  }
-  p {
-    font-size: 13px;
+    font-size: 24px;
   }
   header .navbar-default .navbar-toggle {
     margin-top: 20px;
     margin-bottom: 20px;
   }
+  header.site-header .navbar-default .navbar-toggle {
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
   #slider {
-    padding-top: 90px;
-    padding-bottom: 100px;
+    padding-block: 36px;
   }
-  #slider .block {
-    padding-left: 0px;
+  #feature,
+  #intro,
+  #customers {
+    padding-block: 48px;
+    margin: 20px;
   }
-  #slider .block h1 {
-    font-size: 20px;
+  #intro .block img {
+    padding-left: 0;
   }
-  #slider .block p {
-    font-size: 13px;
+  .post-area {
+    padding-block: 24px;
+  }
+  .post-area a:link,
+  .post-area a:visited {
+    font-size: 24px;
+    overflow-wrap: anywhere;
+  }
+  .modPriceBox {
+    height: auto;
+  }
+  section .btn {
+
+  }
+  #update-center {
+    overflow-wrap: anywhere;
+  }
+  section img {
+    max-width: 100%;
+    height: auto;
   }
   /*--
 	wrapper Start 
@@ -259,13 +331,7 @@ px      68    160    252    */
   #slider-work .block {
     padding-left: 0px;
   }
-  #slider-work .block h1 {
-    font-size: 20px;
-  }
-  #slider-work .block p {
-    font-size: 11px;
-    line-height: 25px;
-  }
+
   /*--
 	portfolio Start 
 --*/
@@ -352,11 +418,8 @@ px      68    160    252    */
     padding-left: 0px;
   }
   #slider-contact .block h1 {
-    font-size: 20px;
-  }
-  #slider-contact .block p {
-    font-size: 11px;
-    line-height: 25px;
+    line-height: 1.15;
+    letter-spacing: normal;
   }
   /*--
 	wrapper-contact Start 
@@ -383,8 +446,17 @@ px      68    160    252    */
   /*--
 	footer Start 
 --*/
-  footer .footer-manu {
-    display: none;
+  footer .footer-manu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 12px;
+  }
+  footer .footer-manu ul li {
+    padding: 0;
+  }
+  footer .footer-manu ul li a {
+    padding: 6px 0;
   }
 }
 /*		Wide Mobile Layout: 480px.

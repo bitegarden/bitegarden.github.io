@@ -1,0 +1,27 @@
+  <video class="hero-video" autoplay muted loop playsinline aria-hidden="true"
+         data-src="{{ '/video/bitegarden-home-background-video.mp4' | relative_url }}"></video>
+  <script>
+    (() => {
+      const video = document.querySelector('#slider .hero-video');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      function applyMotionPreference() {
+        if (reducedMotion.matches) {
+          video.pause();
+          return;
+        }
+
+        if (!video.getAttribute('src')) {
+          video.src = video.dataset.src;
+        }
+        video.play().catch(() => {
+          // Keep the static background if playback is blocked.
+        });
+      }
+
+      video.addEventListener('playing', () => video.classList.add('is-visible'));
+      video.addEventListener('error', () => video.classList.remove('is-visible'));
+      reducedMotion.addEventListener('change', applyMotionPreference);
+      applyMotionPreference();
+    })();
+  </script>
