@@ -14,7 +14,7 @@ If you want to **export reports of quality profiles** and their active rules, th
 
 <h2>Step 1: Download the Report Plugin for SonarQube</h2>
 
-To get started, download the **Report Plugin for SonarQube** via this [link](/sonarqube-report-trial-form)
+Check supported versions on the [Report Plugin for SonarQube Server listing](https://marketplace.bitegarden.com/product/bitegardenReport) or [download the free 14-day Server trial](/sonarqube-report-trial-form).
 
 We also recommend checking the installation instructions. You’ll see that completing this step is very simple and quick.
 

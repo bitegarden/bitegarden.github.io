@@ -50,14 +50,14 @@ SonarQube en su documentación tiene información específica sobre los [Quality
 
 <h3>Utiliza el Quality Gates Board for SonarQube</h3>
 
-En **bitegarden** desarrollamos un plugin para que puedas validar tu código contra **más de un umbral de calidad**. Hablamos de **Quality Gates Board for SonarQube**, que añade una página dentro del proyecto para que puedas validar si tu código cumple contra más de un umbral de calidad.
+En **bitegarden** desarrollamos [Quality Gates Board for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenQualityGatesBoard). El plugin añade una página al proyecto para que puedas comprobar si tu código cumple **varios umbrales de calidad**.
 
 En esta nueva página podrás **personalizar el título de los umbrales de calidad** para que sea más fácil leer el análisis de la información. A continuación, te dejamos un ejemplo de esta página dentro de un proyecto de SonarQube Server: 
 
 <img width="100%" src="/img/sonarqube-quality-gates-board/quality-gates-board-2.png" alt="quality gates board with passed failed conditions">
 
 
-Si quieres probar este plugin en tu instancia, puedes descargarlo a través de [este enlace](https://marketplace.bitegarden.com/download/download-form/70). 
+Para probarlo en tu instancia, [descarga la prueba gratuita de 14 días de Quality Gates Board](https://marketplace.bitegarden.com/download/download-form/70).
 
 ---
 **<span style="color: green">bitegarden</span> team**

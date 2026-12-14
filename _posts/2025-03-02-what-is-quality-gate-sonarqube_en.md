@@ -50,14 +50,14 @@ SonarQube has specific information on the [Quality Gates in its documentation](h
 
 <h3>Use the Quality Gates Board for SonarQube</h3>
 
-At **bitegarden** we have developed a plugin so that you can validate your code against **more than one quality threshold**. We are talking about **Quality Gates Board for SonarQube**, which adds a page within the project so you can validate if your code meets more than one quality threshold.
+At **bitegarden** we have developed [Quality Gates Board for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenQualityGatesBoard). It adds a page to your project where you can check your code against **more than one quality threshold**.
 
 On this new page you will be able to **customize the title of the quality thresholds** so that it is easier to read the analysis of the information. Below, we leave you an example of this page within a SonarQube Server project: 
 
 <img width="100%" src="/img/sonarqube-quality-gates-board/quality-gates-board-2.png" alt="quality gates board with passed failed conditions">
 
 
-If you want to test this plugin on your instance, you can download it via [this link](https://marketplace.bitegarden.com/download/download-form/70). 
+To try it on your instance, [download the free 14-day Quality Gates Board trial](https://marketplace.bitegarden.com/download/download-form/70).
 
 ---
 **<span style="color: green">bitegarden</span> team**

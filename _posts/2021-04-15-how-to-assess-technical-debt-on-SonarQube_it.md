@@ -112,10 +112,10 @@ E così hai imparato cos'è il debito tecnico e come tenerlo sotto controllo gra
 Quindi, cerca di non prendere troppo in prestito, che in futuro dovrai pagarlo... e con gli interessi!
 
 
-E se hai bisogno di mantenere sotto controllo il tuo codice o di avere dei report dettagliati sul suo andamento, dai un'occhiata ai nostri **Plugins per SonarQube**, ti aiuteranno a mantenere sotto controllo e migliorare la qualità del tuo codice.
+Con il metodo SQALE puoi consultare i costi di correzione e seguire l'evoluzione del debito tecnico del tuo progetto.
 <br>
 <br>
-<a href="/it/products" class="btn btn-primary btn-call-to-action fancybox" style="font-weight:bold;font-size:15px; text-transform: uppercase;">SCOPRI I PLUGINS PER SONARQUBE > </a>
+<a href="https://marketplace.bitegarden.com/product/bitegardenSqale" class="btn btn-primary btn-call-to-action" style="font-weight:bold;font-size:15px; text-transform: uppercase;">Scopri SQALE for SonarQube Server</a>
 <br>
 <br/>
 

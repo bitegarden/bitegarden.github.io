@@ -47,13 +47,15 @@ Por lo tanto, ¿Qué diferencias hay entre una vulnerabilidad y un hotspot?
 La diferencia más clara entre un hotspot y una vulnerabilidad es su naturaleza. Mientras que una vulnerabilidad es una **debilidad clara** y presente en el código, un hotspot es más una **zona de riesgo**. 
 Un hotspot podría convertirse en una vulnerabilidad si no se aborda adecuadamente, pero no todas las áreas etiquetadas como hotspots son vulnerables en sí mismas. 
 
-Los plugins de bitegarden ayudan a que leas el listado de hotspots y vulnerabilidades de una forma rápida. En concreto, con el [Report Plugin for SonarQube](/es/sonarqube-report) te muestra este filtro para que puedas exportar un informe del analisis filtrado por code smells, vulnerabilidades y hotspots. 
+Con [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) puedes exportar un informe del análisis filtrado por code smells, vulnerabilidades y hotspots.
 
 <br>
 
 <img src="/img/sonarqube-report/issue-type-report-plugin.png" width="100%" alt="Issue Type filtro">
 
 <br>
+
+Si estás preparando una revisión de seguridad, [Security Assessment for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenSecurity) te permite revisar los hallazgos según estándares como OWASP Top 10 o CWE Top 25 y compartirlos en PDF.
 
 Y hasta aquí este artículo. No dudes en ponerte en contacto con nosotros si quieres más información. 
 

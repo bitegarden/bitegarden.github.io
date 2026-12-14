@@ -105,10 +105,10 @@ And with this, you have been able to see what technical debt is, and how, thanks
 So, try not to borrow too much, that in the future you will have to pay it ... and with interest! 😉
 
 
-And if you need more, we have created some **Plugins for SonarQube** that improve your entire ecosystem of code quality.
+To track technical debt using the SQALE method, you can review remediation costs and see how your project's debt changes over time.
 <br>
 <br>
-<a href="/products" class="btn btn-primary btn-call-to-action fancybox" style="font-weight:bold;font-size:15px; text-transform: uppercase;">GIVE A LOOK TO THE PLUGINS FOR SONARQUBE> </a>
+<a href="https://marketplace.bitegarden.com/product/bitegardenSqale" class="btn btn-primary btn-call-to-action" style="font-weight:bold;font-size:15px; text-transform: uppercase;">View SQALE for SonarQube Server</a>
 <br>
 <br/>
 

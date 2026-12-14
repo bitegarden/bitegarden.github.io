@@ -12,7 +12,7 @@ SonarQube is an essential tool for development teams looking to ensure **code qu
 
 Have you ever needed to prepare a **detailed report** and ended up manually exporting data, taking screenshots, or creating documents from scratch? This task can be slow, repetitive, and error-prone.
 
-In this article, we’ll explore how to generate more comprehensive and useful **reports directly from SonarQube**, thanks to two bitegarden plugins that let you simplify this process: [Report Plugin for SonarQube&trade; Server](https://marketplace.bitegarden.com/product/bitegardenReport) and [Report for SonarQube&trade; Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport).
+In this article, we’ll explore how to generate more comprehensive and useful **reports directly from SonarQube**, thanks to bitegarden’s reporting plugins for Server and Cloud.
 
 <h2>Report Plugin for SonarQube&trade; Server</h2>
 
@@ -34,11 +34,10 @@ Here’s an example of the report you can generate with Report Plugin for SonarQ
 
 Whether your SonarQube instance is Server or Cloud, moving to richer reports is very straightforward:
 
-1 – Download the right plugin:
+1 – Choose the reporting plugin for your platform:
 
-For Server instances, [download the free 14-day trial for Server](https://marketplace.bitegarden.com/download/download-form/55).
-
-For Cloud instances, [download the free 14-day trial for Cloud](https://marketplace.bitegarden.com/download/download-form/64).
+- **SonarQube Server** — [View Report Plugin for SonarQube Server on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenReport) · [Download the free 14-day Server trial](https://marketplace.bitegarden.com/download/download-form/55)
+- **SonarQube Cloud** — [View Report for SonarQube Cloud on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport) · [Download the free 14-day Cloud trial](https://marketplace.bitegarden.com/download/download-form/64)
 
 2 – Install it on your instance (Server only) in just a few minutes, with no complicated configuration. Here are the guides:
 

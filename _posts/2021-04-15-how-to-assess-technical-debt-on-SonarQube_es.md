@@ -104,10 +104,10 @@ Y con esto, has podido ver qué es la deuda técnica, y como gracias a SonarQube
 Así que, intenta no endeudarte mucho, que en el futuro tendrás que pagarlo… ¡y con intereses! 😉
 
 
-Y si necesita más, hemos creado algunos **Plugins para SonarQube** que mejoran todo su ecosistema de calidad de código.
+Con el método SQALE puedes consultar los costes de corrección y ver cómo evoluciona la deuda técnica de tu proyecto.
 <br>
 <br>
-<a href="/products" class="btn btn-primary btn-call-to-action fancybox" style="font-weight:bold;font-size:15px; text-transform: uppercase;">DESCUBRE LOS PLUGINS PARA SONARQUBE > </a>
+<a href="https://marketplace.bitegarden.com/product/bitegardenSqale" class="btn btn-primary btn-call-to-action" style="font-weight:bold;font-size:15px; text-transform: uppercase;">Ver SQALE for SonarQube Server</a>
 <br>
 <br/>
 

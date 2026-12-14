@@ -23,7 +23,7 @@ If what you are looking for is ***generating reports on the quality and security
 <br/>
 <br/>
 
-You can **try this plugin** by downloading it via [this link](https://www.bitegarden.com/sonarqube-report). 
+[View Report Plugin for SonarQube Server on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenReport) to check compatibility or start a trial.
 <br>
 <br>
 
@@ -36,7 +36,7 @@ Ver de forma rápida y sencilla el resumen del estado de tus proyectos. Si esta 
 <br/>
 <br/>
 
-You can **try this plugin** by downloading it via [this link](https://www.bitegarden.com/sonarqube-overview). 
+[View Overview Report for SonarQube Server on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenPortfolio) to check compatibility or start a trial.
 <br>
 <br>
 
@@ -49,7 +49,7 @@ Si necesitas conocer de forma detallada el **cumplimiento de seguridad** de los 
 <br/>
 <br/>
 
-You can **try this plugin** by downloading it via [this link](https://www.bitegarden.com/sonarqube-security). 
+[View Security Assessment for SonarQube Server on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenSecurity) to check compatibility or start a trial.
 <br>
 <br>
 

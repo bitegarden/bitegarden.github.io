@@ -21,7 +21,7 @@ custom report, in most cases you need something faster and easier.
 
 <h2>How to generate PDF form SonarQube?</h2>
 
-With [bitegarden Report for SonarQube](https://marketplace.bitegarden.com/product/bitegardenReport) these reports can be generated
+With **bitegarden Report for SonarQube** these reports can be generated
 in the simplest way possible.
 
 Browsing the project space in the ___"More ..."___ option you will find a section that provides all the reports that
@@ -139,8 +139,7 @@ replace variables with values from SonarQube analysis. More info about how to us
 
 <h3>Discover new report samples</h3>
 
-If you want to check how it works then you can [download the free 14-day trial](https://marketplace.bitegarden.com/download/download-form/55) or
-access to our demo instance and check any of the available projects, like [Apache Airflow](http://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=apache%3Aairflow&qualifier=TRK).
+To see more examples, explore [the Apache Airflow project in our demo instance](http://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=apache%3Aairflow&qualifier=TRK). To generate reports on your own projects, [check supported versions on the Report Plugin for SonarQube Server listing](https://marketplace.bitegarden.com/product/bitegardenReport) or [download the free 14-day trial](https://marketplace.bitegarden.com/download/download-form/55).
 
 What are you waiting for to generate code quality reports? Any suggestion for new reports? Leave your comment and help us to
 improve the product!

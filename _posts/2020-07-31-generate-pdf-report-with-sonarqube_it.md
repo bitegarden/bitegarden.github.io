@@ -18,7 +18,7 @@ SonarQube non offre di default alcuna semplice gestione dei report, sebbene tu p
  
 <h2>Come esportare facilmente un report in PDF?</h2>
 
-Con il nostro [bitegarden Report Plugin for SonarQube](/it/sonarqube-report) questi report possono essere generati in modo semplice e rapido.
+Con **bitegarden Report Plugin for SonarQube** puoi generare questi report in modo semplice e rapido.
 
 All'interno del progetto nell'opzione "**More ...**" troverai una sezione con tutti i report di cui puoi avere bisogno, da un sommario esecutivo a un report interamente personalizzabile. 
 
@@ -125,9 +125,7 @@ Maggiori informazioni su come utilizzarlo [qui](/it/sonarqube-report-documentati
 
 <h3>Scopri altri esempi</h3>
 
-Se vuoi vedere come funziona la creazione di report su SonarQube puoi
-scaricare la **versione di prova di 14 giorni** del [Report Plugin per SonarQube](/it/sonarqube-report-trial-form) o accedere alla nostra istanza demo
-di uno dei progetti disponibili, come [Apache Airflow](http://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=apache%3Aairflow&qualifier=TRK).
+Per vedere altri esempi, esplora il [progetto Apache Airflow nella nostra istanza demo](http://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=apache%3Aairflow&qualifier=TRK). Per generare report sui tuoi progetti, [consulta le versioni compatibili nella scheda di Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) o [scarica la prova gratuita di 14 giorni](/it/sonarqube-report-trial-form).
 
 Cosa aspetti a generare rapporti sulla qualità del codice del tuo progetto? 
 

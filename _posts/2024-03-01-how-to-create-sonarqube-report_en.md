@@ -13,13 +13,12 @@ cover: /img/posts/2024-03-01-how-to-create-sonarqube-report_en.png
 Si quieres **exportar informes de los resultados** de los análisis de los proyectos de SonarQube, estas en el artículo adecuado. A continuación, te vamos a explicar paso por paso cómo puedes generar estos informes. 
 
 
-<h2>Step 1: Download the Report Plugin for SonarQube</h2>
+<h2>Step 1: Choose and download the reporting plugin</h2>
 
-The [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) automatically generates reports for your SonarQube projects. To get started, [download the free 14-day trial for Server](https://marketplace.bitegarden.com/download/download-form/55).
+- **SonarQube Server** — [View Report Plugin for SonarQube Server on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenReport) · [Download the free 14-day Server trial](https://marketplace.bitegarden.com/download/download-form/55)
+- **SonarQube Cloud** — [View Report for SonarQube Cloud on bitegarden Marketplace](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport) · [Download the free 14-day Cloud trial](https://marketplace.bitegarden.com/download/download-form/64)
 
-For Cloud projects, see [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport) or [download the free 14-day trial for Cloud](https://marketplace.bitegarden.com/download/download-form/64).
-
-On the other hand, we leave [here](/sonarqube-report-documentation) the installation instructions. You will see that it is very simple to complete this step.
+The steps below use SonarQube Server. Follow the [Server plugin installation instructions](/sonarqube-report-documentation) before generating your first report.
 
 
 <h2>Step 2: Generate reports</h2>
