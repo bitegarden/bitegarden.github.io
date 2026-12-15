@@ -39,7 +39,7 @@ MQR Mode is ideal if your organization already works with advanced quality metri
 Standard Experience is still the best option if you prefer simpler and more straightforward reports, or if your team is not yet using MQR as the default.
 
 ## How to update the Overview Report plugin
-If you have the [Universal Plugin Manager for SonarQube Server&trade; (UPM)](//marketplace.bitegarden.com/product/bitegardenUniversalPluginManager) you just need to click the update button in your instance administration. 
+If you have the [Universal Plugin Manager for SonarQube Server&trade; (UPM)](https://marketplace.bitegarden.com/product/bitegardenUniversalPluginManager) you just need to click the update button in your instance administration. 
 
 ---
 **<span style="color: green">bitegarden</span> team**
