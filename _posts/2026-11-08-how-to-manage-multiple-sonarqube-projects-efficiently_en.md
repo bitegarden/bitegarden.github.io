@@ -14,7 +14,7 @@ Managing a few projects in SonarQube is relatively straightforward. But what hap
 
 Finding inactive projects, reviewing users, organizing tags, and performing repetitive administrative tasks can take a lot of time. As the number of projects grows, keeping a SonarQube instance organized becomes increasingly challenging for administrators.
 
-In this guide, we'll explore **how to manage multiple SonarQube projects**, optimize administrative tasks, and simplify instance management with Control Center for SonarQube Server.
+In this guide, we'll explore **how to manage multiple SonarQube projects**, optimize administrative tasks, and simplify instance management with [Control Center for SonarQube Server](/sonarqube-control-center).
 
 <h2>Why is managing multiple SonarQube projects challenging?</h2>
 
@@ -90,7 +90,7 @@ Want to spend less time on administrative tasks and keep your SonarQube projects
 
 Explore its features and see how it can make your daily SonarQube administration easier.
 
-**[Download Control Center](https://marketplace.bitegarden.com/product/bitegardenControlCenter)**
+**[Download Control Center](https://marketplace.bitegarden.com/product/bitegardenControlCenter?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=control-center-guide-en)**
 
 
 ---

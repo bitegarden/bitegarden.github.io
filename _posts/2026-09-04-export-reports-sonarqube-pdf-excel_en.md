@@ -21,7 +21,7 @@ Depending on the report and the version of SonarQube being used, you can **colle
 
 If you use Community Build, see [your options for creating a PDF report](/export-pdf-sonarqube-community-build), including how to build one from Web API data.
 
-With **Report Plugin for SonarQube&trade; Server**, you can generate a PDF report directly from the SonarQube interface.
+With **[Report Plugin for SonarQube&trade; Server](/sonarqube-report)**, you can generate a PDF report directly from the SonarQube interface.
 
 The process is simple: **install the plugin, access the project you want to analyze, and generate the report from SonarQube**. The PDF collects the project's most relevant metrics and presents them in a format ready to share. The main advantage is that you do not need to manually prepare the document or copy data from SonarQube into another format.
 
@@ -63,7 +63,7 @@ This way, the report can be used both for a quick overview of the project and fo
 
 <h2>What if you use SonarQube Cloud?</h2>
 
-For projects analyzed with SonarQube Cloud (SonarCloud), there is **Report for SonarQube&trade; Cloud**, a specific alternative for generating reports without depending on the SonarQube Server interface. You can use it to generate anything from a one-page executive report with the main metrics to a more comprehensive report with information about: Bugs, Vulnerabilities, Security Hotspots, Code smells, Quality metrics, and Project status.
+For projects analyzed with SonarQube Cloud (SonarCloud), there is **[Report for SonarQube&trade; Cloud](/sonarcloud-report)**, a specific alternative for generating reports without depending on the SonarQube Server interface. You can use it to generate anything from a one-page executive report with the main metrics to a more comprehensive report with information about: Bugs, Vulnerabilities, Security Hotspots, Code smells, Quality metrics, and Project status.
 
 In addition, reports can be generated **from a CI/CD pipeline**, allowing you to automate documentation creation after specific analyses.
 
@@ -83,7 +83,7 @@ The choice depends on what you want to do with the results:
 
 - **ODT**: a good option when you want to use a template and adapt the document to your organization's needs.
 
-Check the available formats and compatibility on the Marketplace listing for your platform: [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) or [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport).
+Check the available formats and compatibility on the Marketplace listing for your platform: [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-en) or [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-en).
 
 <h2>Why use a plugin to generate SonarQube reports?</h2>
 
@@ -93,5 +93,5 @@ bitegarden's Report Plugins automate this process. In just a few clicks, you can
 
 If you need to export **SonarQube to PDF, generate an Excel** file with your project metrics, or create a detailed report with bugs, code smells, coverage, duplication, and security, bitegarden's Report Plugins can considerably simplify the process.
 
-[Download the free 14-day Server trial](https://marketplace.bitegarden.com/download/download-form/55) or [download the free 14-day Cloud trial](https://marketplace.bitegarden.com/download/download-form/64).
+[Download the free 14-day Server trial](https://marketplace.bitegarden.com/download/download-form/55?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-en) or [download the free 14-day Cloud trial](https://marketplace.bitegarden.com/download/download-form/64?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-en).
 

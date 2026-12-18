@@ -4,7 +4,7 @@ title: Report Plugin for SonarQube
 description: Download SonarQube reports in PDF or create your own reports from customisable ODT templates. Fast, clean, and no configuration required.
 image: /img/sonarqube-report/sonarqube-report-cover.jpg
 permalink: /sonarqube-report
-trial: https://marketplace.bitegarden.com/download/download-form/55
+trial: "https://marketplace.bitegarden.com/download/download-form/55?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=website&utm_content=sonarqube-report-en"
 ---
 
 <section id="global-header-product">
@@ -14,7 +14,7 @@ trial: https://marketplace.bitegarden.com/download/download-form/55
         <div class="block">
           <h1>Report for SonarQube&trade; Server</h1>
           <p>Generate your project report in PDF or from a fully customizable ODT template </p>
-          <a class="btn btn-default fancybox price-button" href="https://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=org.owasp.webgoat%3Awebgoat&qualifier=TRK"  target="_blank" style="padding:10px 30px">LIVE DEMO</a>&nbsp;&nbsp;&nbsp; <a class="btn btn-default fancybox price-button" href="https://marketplace.bitegarden.com/download/download-form/55" style="padding:10px 30px">DOWNLOAD</a>&nbsp;&nbsp;&nbsp; <a href="#product-block-center" style="padding:10px 30px" class="btn btn-primary fancybox">BUY NOW</a>
+          <a class="btn btn-default fancybox price-button" href="https://sonarqube.bitegarden.com/project/extension/bitegardenReport/report_page?id=org.owasp.webgoat%3Awebgoat&qualifier=TRK"  target="_blank" style="padding:10px 30px">LIVE DEMO</a>&nbsp;&nbsp;&nbsp; <a class="btn btn-default fancybox price-button" href="{{ page.trial | escape }}" style="padding:10px 30px">DOWNLOAD</a>&nbsp;&nbsp;&nbsp; <a href="#product-block-center" style="padding:10px 30px" class="btn btn-primary fancybox">BUY NOW</a>
         </div>
       </div>
     </div>
@@ -61,7 +61,7 @@ trial: https://marketplace.bitegarden.com/download/download-form/55
             metrics from your SonarQube project and present them in an editable document, so you can add any additional information needed for audits or internal reviews.
           </p>
           <p class="center-text">
-            <a class="btn btn-default btn-call-to-action fancybox" href="https://marketplace.bitegarden.com/download/download-form/55">Try it free</a>
+            <a class="btn btn-default btn-call-to-action fancybox" href="{{ page.trial | escape }}">Try it free</a>
             <a class="btn btn-primary btn-call-to-action fancybox" referrerpolicy="unsafe-url"
                href="{{ site.paypal.backendUrl }}?pluginKey=bitegarden-sonarqube-report&platform=sonarqube">Buy Now</a>
           </p>
@@ -221,7 +221,7 @@ trial: https://marketplace.bitegarden.com/download/download-form/55
           </ul>
         </div>
         <div>
-          <a class="btn btn-default fancybox price-button" href="https://marketplace.bitegarden.com/download/download-form/55" style="text-transform: uppercase;">
+          <a class="btn btn-default fancybox price-button" href="{{ page.trial | escape }}" style="text-transform: uppercase;">
             Download and Try
           </a>
         </div>

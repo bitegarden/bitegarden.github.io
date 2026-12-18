@@ -14,7 +14,7 @@ Gestionar unos pocos proyectos en SonarQube es relativamente sencillo. Pero ¿qu
 
 Localizar proyectos inactivos, revisar usuarios, organizar etiquetas y realizar tareas administrativas repetitivas puede consumir mucho tiempo. A medida que crece el número de proyectos, mantener una instancia organizada se convierte en un desafío para los administradores.
 
-En esta guía veremos **cómo gestionar múltiples proyectos de SonarQube**, optimizar las tareas administrativas y simplificar la gestión de la instancia con Control Center for SonarQube Server.
+En esta guía veremos **cómo gestionar múltiples proyectos de SonarQube**, optimizar las tareas administrativas y simplificar la gestión de la instancia con [Control Center for SonarQube Server](/es/sonarqube-control-center).
 
 <h2>¿Por qué es complicado administrar muchos proyectos de SonarQube?</h2>
 
@@ -94,7 +94,7 @@ También puedes descubrir cómo evolucionaron las operaciones de etiquetado masi
 
 Descubre sus funcionalidades y comprueba cómo puede ayudarte en la administración diaria de tu instancia.
 
-**[Descargar Control Center](https://marketplace.bitegarden.com/product/bitegardenControlCenter)**
+**[Descargar Control Center](https://marketplace.bitegarden.com/product/bitegardenControlCenter?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=control-center-guide-es)**
 
 
 ---

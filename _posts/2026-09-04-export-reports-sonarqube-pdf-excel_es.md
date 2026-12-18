@@ -22,7 +22,7 @@ Dependiendo del informe y de la versión de SonarQube utilizada, puedes **recopi
 
 Si usas Community Build, consulta [las opciones para generar un PDF](/exportar-pdf-sonarqube-community-build), incluida la posibilidad de preparar tu propio informe con datos de la Web API.
 
-Con **Report Plugin for SonarQube&trade; Server** puedes generar un informe PDF directamente desde la interfaz de SonarQube.
+Con **[Report Plugin for SonarQube&trade; Server](/es/sonarqube-report)** puedes generar un informe PDF directamente desde la interfaz de SonarQube.
 
 El proceso es sencillo: **instala el plugin, accede al proyecto que quieres analizar y genera el informe desde SonarQube**. El PDF recopila las métricas más relevantes del proyecto y las presenta en un formato preparado para compartir. La principal ventaja es que no necesitas preparar manualmente el documento ni copiar los datos de SonarQube a otro formato.
 
@@ -64,7 +64,7 @@ De esta forma, el informe puede servir tanto para una visión rápida del proyec
 
 <h2>¿Y si utilizas SonarQube Cloud?</h2>
 
-Para proyectos analizados con SonarQube Cloud (SonarCloud) existe **Report for SonarQube&trade; Cloud**, una alternativa específica para generar informes sin depender de la interfaz de SonarQube Server. Puedes utilizarlo para generar desde un informe ejecutivo de una sola página, con las métricas principales, hasta un informe más completo con información sobre: Bugs, Vulnerabilidades, Security Hotspots, Code smells, Métricas de calidad y Estado del proyecto.
+Para proyectos analizados con SonarQube Cloud (SonarCloud) existe **[Report for SonarQube&trade; Cloud](/es/sonarcloud-report)**, una alternativa específica para generar informes sin depender de la interfaz de SonarQube Server. Puedes utilizarlo para generar desde un informe ejecutivo de una sola página, con las métricas principales, hasta un informe más completo con información sobre: Bugs, Vulnerabilidades, Security Hotspots, Code smells, Métricas de calidad y Estado del proyecto.
 
 Además, los informes pueden generarse **desde un pipeline CI/CD**, lo que permite automatizar la creación de documentación después de determinados análisis.
 
@@ -84,7 +84,7 @@ La elección depende de lo que quieras hacer con los resultados:
 
 - **ODT**: una buena opción cuando quieres utilizar una plantilla y adaptar el documento a las necesidades de tu organización.
 
-Consulta los formatos disponibles y la compatibilidad en la ficha de tu plataforma: [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport) o [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport).
+Consulta los formatos disponibles y la compatibilidad en la ficha de tu plataforma: [Report Plugin for SonarQube Server](https://marketplace.bitegarden.com/product/bitegardenReport?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-es) o [Report for SonarQube Cloud](https://marketplace.bitegarden.com/product/bitegardenSonarCloudReport?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-es).
 
 <h2>¿Por qué utilizar un plugin para generar informes de SonarQube? </h2>
 
@@ -94,4 +94,4 @@ Los Report Plugins de bitegarden automatizan ese proceso. En pocos clics puedes 
 
 Si necesitas exportar **SonarQube a PDF, generar un Excel** con las métricas del proyecto o crear un informe detallado con bugs, code smells, cobertura, duplicaciones y seguridad, los Report Plugins de bitegarden pueden simplificar considerablemente el proceso.
 
-[Descarga la prueba gratuita de 14 días para Server](https://marketplace.bitegarden.com/download/download-form/55) o [descarga la prueba gratuita de 14 días para Cloud](https://marketplace.bitegarden.com/download/download-form/64).
+[Descarga la prueba gratuita de 14 días para Server](https://marketplace.bitegarden.com/download/download-form/55?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-es) o [descarga la prueba gratuita de 14 días para Cloud](https://marketplace.bitegarden.com/download/download-form/64?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=reporting-guide-es).
