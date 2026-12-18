@@ -21,6 +21,6 @@ AI and coding agents **have changed how quickly code gets written**. They can ge
 
 <h2>How we help teams care for their code</h2>
 
-We build plugins for **SonarQube Server and SonarQube Cloud** that help teams detect issues, track how their projects change over time, and share analysis results. That could mean **deciding which issues to fix first** after a review or putting together a report so the whole team can agree on what to do next. To see which plugins are available for your setup, visit the [bitegarden marketplace](https://marketplace.bitegarden.com/).
+We build [plugins for **SonarQube Server and SonarQube Cloud**](/products/) that help teams detect issues, track how their projects change over time, and share analysis results. That could mean **deciding which issues to fix first** after a review or putting together a report so the whole team can agree on what to do next. To see which plugins are available for your setup, visit the [bitegarden marketplace](https://marketplace.bitegarden.com/?utm_source=bitegarden_web&utm_medium=referral&utm_campaign=blog&utm_content=logo-refresh-en).
 
 Thank you to everyone who uses our plugins and **tells us what works for them** and where we can improve. You can see the refreshed logo on the [bitegarden homepage](/).
